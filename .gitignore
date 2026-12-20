@@ -1,0 +1,17 @@
+﻿# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+
+# App runtime
+app/data/*.db
+app/data/*.db-shm
+app/data/*.db-wal
+app/data/backups/
+app/node_modules/
+app/.env
+app/SETUP_CREDENTIALS.txt
+
+# Temp
+*.tmp
+nul

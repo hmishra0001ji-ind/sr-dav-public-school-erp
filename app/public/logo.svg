@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f6b21a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#0b3d66" stroke="url(#g)" stroke-width="6"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#f6b21a" stroke-width="2"/>
+  <path d="M60 28 L67 48 L88 48 L71 60 L77 80 L60 67 L43 80 L49 60 L32 48 L53 48 Z" fill="url(#g)"/>
+  <text x="60" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">DAV</text>
+</svg>
