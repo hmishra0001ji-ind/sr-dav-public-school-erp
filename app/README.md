@@ -43,3 +43,4 @@ Before real school use, you must still add:
 - full exam/HR/payroll/library/inventory/certificates workflows
 - HTTPS domain, firewall, backups, monitoring, and disaster recovery
 - strong password policy / SSO as required
+
