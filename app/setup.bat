@@ -10,7 +10,9 @@ echo.
 where node >nul 2>nul
 if errorlevel 1 (
   echo [ERROR] Node.js not found.
-  echo Install Node.js 20+ from https://nodejs.org/ and run setup.bat again.
+  echo Please install Node.js (LTS) from https://nodejs.org/
+  echo Then run this setup.bat file again.
+  echo.
   pause
   exit /b 1
 )
@@ -28,19 +30,18 @@ if not exist "data" (
 if not exist ".env" (
   if exist ".env.example" (
     copy /Y ".env.example" ".env" >nul
-    echo [OK] Created .env from .env.example
+    echo [OK] Created .env file.
   ) else (
-    echo [INFO] No .env.example found, skipping.
+    echo [INFO] .env.example not found, skipping.
   )
 ) else (
-  echo [OK] .env already exists.
+  echo [OK] .env file already exists.
 )
 
 echo.
-echo Setup complete.
-echo Default local login users are created on first server start.
-echo See SETUP_CREDENTIALS.txt for local dev credentials.
+echo ==========================================
+echo  All setup done!
+echo  You now go to the app folder and run the run.bat file.
+echo ==========================================
 echo.
-echo Starting the app now...
-echo.
-call run.bat
+pause
